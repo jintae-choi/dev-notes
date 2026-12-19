@@ -8,13 +8,13 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Jintae Brain",
+    pageTitle: "Dev Notes",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
     analytics: null,
     locale: "ko-KR",
-    baseUrl: "jintae-choi.github.io/Jintae_Brain",
+    baseUrl: "jintae-choi.github.io/dev-notes",
     ignorePatterns: ["private", "templates", ".obsidian", "LICENSE.md"],
     defaultDateType: "modified",
     theme: {

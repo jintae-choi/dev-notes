@@ -1,8 +1,8 @@
-# Jintae Brain
+# Dev Notes
 
 Quartz v4 기반 개발 공부 노트 사이트.
 
-- 사이트: https://jintae-choi.github.io/Jintae_Brain
+- 사이트: https://jintae-choi.github.io/dev-notes (구 `Jintae_Brain`)
 - 프로젝트 운영 가이드: [docs/가이드/00_프로젝트 운영 가이드.md](docs/%EA%B0%80%EC%9D%B4%EB%93%9C/00_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%9A%B4%EC%98%81%20%EA%B0%80%EC%9D%B4%EB%93%9C.md)
 - AI 운영 가이드(스킬·서브에이전트·훅): [docs/가이드/01_AI 운영 가이드.md](docs/%EA%B0%80%EC%9D%B4%EB%93%9C/01_AI%20%EC%9A%B4%EC%98%81%20%EA%B0%80%EC%9D%B4%EB%93%9C.md)
 - AI 도구 지침 원본: [AGENTS.md](AGENTS.md) — Codex 등은 네이티브 로드, Claude Code는 [CLAUDE.md](CLAUDE.md)가 임포트
