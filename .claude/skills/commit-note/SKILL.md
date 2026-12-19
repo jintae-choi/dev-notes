@@ -10,7 +10,7 @@ disable-model-invocation: true
 
 작업 중인 수정 파일을 분석해 커밋 메시지 초안을 만든다. `$ARGUMENTS`로 추가 힌트를 받는다.
 
-- 커밋 규칙(승인 후 실행·`--no-verify` 금지·Co-Authored-By 금지·병렬 세션 시 경로 지정 스테이지)은 전역 `~/.claude/jintae_git작업.md`가 우선한다.
+- 커밋 규칙(승인 후 실행·`--no-verify` 금지·Co-Authored-By 금지·병렬 세션 시 경로 지정 스테이지)은 전역 `git-work` 스킬이 우선한다.
 - 원격까지 한 번에 맞추려면 전역 `/sync` 스킬을 쓴다. 이 스킬은 **메시지 초안 + 로컬 커밋**까지만 한다.
 
 ## 실행 절차

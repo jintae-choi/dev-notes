@@ -7,6 +7,8 @@ tsconfig.tsbuildinfo
 .obsidian
 .quartz-cache
 .env
+.playwright-mcp/
+.claude/settings.local.json
 private/
 .replit
 replit.nix
